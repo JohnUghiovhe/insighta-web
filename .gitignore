@@ -1,8 +1,15 @@
+# build
 node_modules/
 dist/
 .next/
-.vercel/
-*.tsbuildinfo
-.env
+# environment
 npm-debug.log*
+# data
 data/
+# logs
+logs/
+# test
+test/
+# misc
+misc/
+config.bat
